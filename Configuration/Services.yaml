@@ -1,0 +1,10 @@
+services:
+  _defaults:
+    autowire: true
+    autoconfigure: true
+    public: false
+
+  Npostnik\TemplateForEditors\Backend\EventListener\ModuleEventListener:
+    tags:
+      - name: event.listener
+        identifier: 'template-for-editors/backend/modify-module-access'
